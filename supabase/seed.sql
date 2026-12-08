@@ -10,7 +10,7 @@ Av. São Miguel dos Caribés, 23 (confirmar: 23 ou 25), Neópolis, Natal/RN. Des
 
 ## Fatos confirmados
 - Vende produtos regionais do sertão nordestino, com origem forte em Jucurutu (RN): queijo de coalho, queijo de manteiga, nata, manteiga da terra, carne de sol, carneiro, linguiça, fígado, feijão da terra, bolachas (ex.: copinha), doces, iogurtes, vinagres e itens a granel (sementes).
-- Equipe: o dono (trabalha de domingo a domingo) e 2 funcionários. O filho ajuda, sem cargo formal.
+- Equipe: o dono (trabalha de domingo a domingo) e 2 funcionários.
 - Sistema de PDV/gestão: **Gdoor**, que emite relatórios. Pagamentos pela maquininha.
 - Vendas pelo balcão e pelo WhatsApp (84) 99969-5062. O dono atende o WhatsApp, vê pouco as mensagens e envia por motoboy (Uber Moto).
 - Fornecedores trocam o que estraga: perda de estoque não é um problema relevante.
@@ -18,7 +18,7 @@ Av. São Miguel dos Caribés, 23 (confirmar: 23 ou 25), Neópolis, Natal/RN. Des
 - Público principal: pessoas mais velhas que gostam do sertão e moradores da região. Poucos compram para presente ou em quantidade.
 
 ## Números informados (não confirmados)
-- Vendas diárias entre R$ 1.000 e R$ 3.000 (estimativa do filho).
+- Vendas diárias entre R$ 1.000 e R$ 3.000 (estimativa informada, não confirmada).
 - Retirada líquida do dono: cerca de R$ 5.000/mês.
 - Faturamento, custos fixos e margens reais: **desconhecidos**. Ver [[financeiro/_contexto]].
 
@@ -97,7 +97,7 @@ $md$),
 ('estrategico/_contexto.md', 'estrategico', 'Estratégico — contexto', '{estrategico,contexto}', true, 'humano', $md$
 # Estratégico — contexto
 
-Objetivo declarado pela família: sair da estagnação e construir um negócio mais lucrativo, organizado e menos dependente do dono — não só vender mais por alguns dias.
+Objetivo declarado: sair da estagnação e construir um negócio mais lucrativo, organizado e menos dependente do dono — não só vender mais por alguns dias.
 
 Ver [[estrategico/diagnostico-inicial]].
 $md$),
