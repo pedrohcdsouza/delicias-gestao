@@ -35,7 +35,8 @@ $md$),
 - **WhatsApp será automatizado**, não atendido por um funcionário. Começar pelo WhatsApp Business (grátis) + página de pedidos; robô em plataforma com API oficial só se o volume pedir. Nunca usar ferramenta não oficial (risco de perder o número).
 - **Análise financeira adiada** naquela data; retomada neste sistema.
 - **Página de pedidos** em desenvolvimento (catálogo → detalhe → pedido montado no WhatsApp), com visual sertanejo inspirado no Mangai.
-- **Sistema interno de gestão**: Next.js + Supabase na Vercel, IA Claude, domínio .com.br a registrar.
+- **Sistema interno de gestão**: Next.js + Supabase (plano gratuito) na Vercel (Hobby), IA gratuita pelo Vercel AI Gateway, no endereço gestao.deliciasdosertaorn.com.br.
+- **Custos no mínimo:** começar só com planos gratuitos; domínio deliciasdosertaorn.com.br registrado (R$ 40/ano).
 $md$),
 
 ('comercial/_contexto.md', 'comercial', 'Comercial — contexto', '{comercial,contexto}', true, 'humano', $md$
