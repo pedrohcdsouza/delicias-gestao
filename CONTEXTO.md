@@ -1,0 +1,80 @@
+# Delícias do Sertão — contexto do projeto
+
+Resumo para continuar o trabalho em outra conversa ou ferramenta. Atualizado em 09/12/2026.
+
+## A empresa
+
+- **Delícias do Sertão — Produtos Regionais**. Av. São Miguel dos Caribés, 23/25, Neópolis, Natal/RN. Desde 2005.
+- Vende produtos do sertão do RN: queijo de coalho, queijo de manteiga, nata, manteiga da terra, carne de sol, carneiro, linguiça, fígado, feijão da terra, bolacha copinha, rapadura, doces e kits de presente.
+- **Queijeira do Neto** é o fornecedor de queijo que mais vende. Também há produtos de Jucurutu (RN).
+- Equipe: o dono e 2 funcionários. PDV: **Gdoor** (sem API; exportar CSV/Excel).
+- Vendas no balcão e pelo WhatsApp **(84) 99969-5062**, com entrega por motoboy. Instagram **@deliciasdosertao.br**.
+- Público: majoritariamente mais velho, compra por confiança. Precisa de textos grandes e alto contraste.
+- Números informados (não confirmados): R$ 1–3 mil/dia em vendas e cerca de R$ 5 mil/mês de retirada do dono. Custos reais ainda desconhecidos.
+
+## Decisões já tomadas
+
+- A agência de Instagram (R$ 300/mês) foi cancelada.
+- O WhatsApp será automatizado, nunca com ferramenta não oficial. Começa pelo WhatsApp Business, com catálogo e página de pedidos.
+- Tudo no plano gratuito por enquanto (Vercel Hobby, Supabase Free).
+- O sistema não deve presumir quem é o usuário (nada de "pai", "filho" ou "família").
+- Termos financeiros: **Faturamento, Despesas, Lucro, Margem de lucro**.
+
+## Identidade visual (em validação)
+
+- **Direção escolhida:** inspirada no FETRAFI Nordeste, na versão "amarelo e laranja".
+  - Cores: creme `#FFEED9`, marrom `#2A1601`, amarelo `#FFB31E`, laranja `#FF6614` e areia `#EBC58F`.
+  - Verde do logo: `#0B864F`.
+- **Fontes:** Londrina Solid (títulos em caixa alta, estilo letreiro) e Archivo (texto; versão larga, 125%, para rótulos).
+- **Logo:** cacto verde com "DELÍCIAS DO SERTÃO" em letra condensada e "PRODUTOS REGIONAIS" em verde. Redesenhado em vetor a partir da fachada: `site/img/logo.svg` e `site/img/logo-claro.svg`.
+- **Elementos do sertão:** fachadas de casa do interior (platibanda, frontão), letra de abridor de letras e faixas de cor.
+- Falta: fotos reais (produtos e o dono no balcão). O **caderno de design** será refeito depois que a direção de cores for validada.
+
+## O que está no ar
+
+| O quê | Endereço | Onde |
+|---|---|---|
+| Landing page | https://deliciasdosertaorn.com.br | Vercel, projeto `delicias-site` (pasta `site/` do repositório, HTML/CSS estático) |
+| Sistema de gestão | https://gestao.deliciasdosertaorn.com.br | Vercel, projeto `delicias-gestao` (Next.js 16) |
+| Código | github.com/pedrohcdsouza/delicias-gestao (privado) | branch `main` |
+| Banco | Supabase, projeto `delicias-gestao` (id `yneblchzcfeaacftrihm`, São Paulo) | organização "Delicias do Sertão" |
+| Domínio | deliciasdosertaorn.com.br | registrado em nome da família; DNS na Hostinger |
+
+**DNS na Hostinger:**
+- `A @` → `216.198.79.1` e `64.29.17.1`
+- `CNAME www` → `3d69097cc39908e6.vercel-dns-017.com`
+- `CNAME gestao` → `8a4f03df98d6761d.vercel-dns-017.com`
+
+**Publicação:**
+- O `delicias-site` está ligado ao GitHub: cada push na `main` publica sozinho.
+- O `delicias-gestao` ainda não está ligado: publica por deploy manual. Para automatizar, use Vercel → Settings → Git → Connect.
+
+## Sistema de gestão (gestao.)
+
+- **Stack:** Next.js 16 (App Router, `proxy.ts`), React 19, Tailwind v4, Supabase (Auth + Postgres com RLS) e AI SDK v7 via Vercel AI Gateway (modelo `google/gemini-3.1-flash-lite`, configurável pela variável `AI_MODEL`).
+- **Quatro áreas:** Comercial, Operacional, Financeiro e Estratégico. Cada uma tem um especialista de IA com memória persistente em notas markdown no estilo Obsidian (`[[links]]`, versões e notas fixadas), além de plano de ação e indicadores.
+- **Finanças:** dashboard de entradas e saídas (tabela `lancamentos`, view `lancamentos_mensal`). Tem **dados simulados** de jan/2025 a dez/2026 (`origem = 'simulado'`). Para apagar: `delete from lancamentos where origem='simulado'`.
+- **Permissões:**
+  - Papéis: admin, gestor e colaborador.
+  - Acesso por área: nenhum, leitura ou edição.
+  - Acesso a Finanças é separado.
+  - Pré-cadastro por e-mail (`pre_cadastro`) e troca de senha obrigatória no primeiro acesso.
+- **Usuários:**
+  - pedrohcsouza2005@gmail.com: admin.
+  - luis.fellipes@hotmail.com: só leitura de Finanças.
+- **Migrations:** `supabase/migrations/0001` a `0003`. Seed: `supabase/seed.sql` e `supabase/seed_financas_simulado.sql`.
+
+## Pendências
+
+- [ ] Cadastrar cartão na Vercel (AI Gateway) para liberar o crédito grátis da IA (chat das áreas) e a geração de imagens.
+- [ ] Supabase → Authentication: desligar cadastro público; Site URL `https://gestao.deliciasdosertaorn.com.br`; Redirect URLs com `https://gestao.deliciasdosertaorn.com.br/**`.
+- [ ] Fotos reais para a landing page (produtos da Queijeira do Neto, balcão, fachada).
+- [ ] Validar cores e refazer o caderno de design na direção amarelo e laranja.
+- [ ] Confirmar o número da loja (23 ou 25), o horário de funcionamento e as cidades de origem dos produtos.
+- [ ] Exportar vendas e custos do Gdoor para trocar os dados simulados pelos reais.
+
+## Artefatos no claude.ai (abrem com a mesma conta)
+
+- Protótipo do site com 4 versões de cor: https://claude.ai/artifact/U1VfWdDjZqjAb7aamuB4wL
+- Caderno de design (versão anterior, sóbria; será refeita): https://claude.ai/artifact/AY4kpKLpGE5AfRxF4aJBTD
+- Página de pedidos no estilo Mangai (primeira versão): https://claude.ai/code/artifact/9fe40c06-d29a-4c65-978f-d8e0903f8b64
