@@ -28,7 +28,8 @@ Resumo para continuar o trabalho em outra conversa ou ferramenta. Atualizado em 
 - **Fontes:** Londrina Solid (títulos em caixa alta, estilo letreiro) e Archivo (texto; versão larga, 125%, para rótulos).
 - **Logo:** cacto verde com "DELÍCIAS DO SERTÃO" em letra condensada e "PRODUTOS REGIONAIS" em verde. Redesenhado em vetor a partir da fachada: `site/img/logo.svg` e `site/img/logo-claro.svg`.
 - **Elementos do sertão:** fachadas de casa do interior (platibanda, frontão), letra de abridor de letras e faixas de cor.
-- Falta: fotos reais (produtos e o dono no balcão). O **caderno de design** será refeito depois que a direção de cores for validada.
+- **Direção adotada: amarelo e laranja.** O design system "Delícias do Sertão" no claude.ai (link abaixo) é a referência oficial: temas Creme (site) e Couro (gestão), componentes e DESIGN.md para o Stitch.
+- Falta: fotos reais (produtos e o dono no balcão).
 
 ## O que está no ar
 
@@ -69,12 +70,12 @@ Resumo para continuar o trabalho em outra conversa ou ferramenta. Atualizado em 
 - [ ] Cadastrar cartão na Vercel (AI Gateway) para liberar o crédito grátis da IA (chat das áreas) e a geração de imagens.
 - [ ] Supabase → Authentication: desligar cadastro público; Site URL `https://gestao.deliciasdosertaorn.com.br`; Redirect URLs com `https://gestao.deliciasdosertaorn.com.br/**`.
 - [ ] Fotos reais para a landing page (produtos da Queijeira do Neto, balcão, fachada).
-- [ ] Validar cores e refazer o caderno de design na direção amarelo e laranja.
+- [ ] Aplicar o tema Couro do design system no sistema de gestão.
 - [ ] Confirmar o número da loja (23 ou 25), o horário de funcionamento e as cidades de origem dos produtos.
 - [ ] Exportar vendas e custos do Gdoor para trocar os dados simulados pelos reais.
 
 ## Artefatos no claude.ai (abrem com a mesma conta)
 
 - Protótipo do site com 4 versões de cor: https://claude.ai/artifact/U1VfWdDjZqjAb7aamuB4wL
-- Caderno de design (versão anterior, sóbria; será refeita): https://claude.ai/artifact/AY4kpKLpGE5AfRxF4aJBTD
+- Design system oficial (amarelo e laranja): https://claude.ai/artifact/AY4kpKLpGE5AfRxF4aJBTD
 - Página de pedidos no estilo Mangai (primeira versão): https://claude.ai/code/artifact/9fe40c06-d29a-4c65-978f-d8e0903f8b64
