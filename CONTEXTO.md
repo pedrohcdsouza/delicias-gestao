@@ -52,6 +52,8 @@ Resumo para continuar o trabalho em outra conversa ou ferramenta. Atualizado em 
 
 ## Sistema de gestão (gestao.)
 
+- **Hoje (09/12/2026):** o sistema mostra só o **dashboard de faturamento mensal (jan a dez)**, em preto e branco (Archivo, logo monocromático), com cabeçalho simples (Usuários, Minha conta, Sair). As telas das áreas, IA, memória e plano de ação continuam no código, fora do menu.
+
 - **Stack:** Next.js 16 (App Router, `proxy.ts`), React 19, Tailwind v4, Supabase (Auth + Postgres com RLS) e AI SDK v7 via Vercel AI Gateway (modelo `google/gemini-3.1-flash-lite`, configurável pela variável `AI_MODEL`).
 - **Quatro áreas:** Comercial, Operacional, Financeiro e Estratégico. Cada uma tem um especialista de IA com memória persistente em notas markdown no estilo Obsidian (`[[links]]`, versões e notas fixadas), além de plano de ação e indicadores.
 - **Finanças:** dashboard de entradas e saídas (tabela `lancamentos`, view `lancamentos_mensal`). Tem **dados simulados** de jan/2025 a dez/2026 (`origem = 'simulado'`). Para apagar: `delete from lancamentos where origem='simulado'`.
@@ -70,7 +72,6 @@ Resumo para continuar o trabalho em outra conversa ou ferramenta. Atualizado em 
 - [ ] Cadastrar cartão na Vercel (AI Gateway) para liberar o crédito grátis da IA (chat das áreas) e a geração de imagens.
 - [ ] Supabase → Authentication: desligar cadastro público; Site URL `https://gestao.deliciasdosertaorn.com.br`; Redirect URLs com `https://gestao.deliciasdosertaorn.com.br/**`.
 - [ ] Fotos reais para a landing page (produtos da Queijeira do Neto, balcão, fachada).
-- [ ] Aplicar o tema Couro do design system no sistema de gestão.
 - [ ] Confirmar o número da loja (23 ou 25), o horário de funcionamento e as cidades de origem dos produtos.
 - [ ] Exportar vendas e custos do Gdoor para trocar os dados simulados pelos reais.
 
