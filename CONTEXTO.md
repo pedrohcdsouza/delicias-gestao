@@ -4,7 +4,7 @@ Resumo para continuar o trabalho em outra conversa ou ferramenta. Atualizado em 
 
 ## A empresa
 
-- **Delícias do Sertão — Produtos Regionais**. Av. São Miguel dos Caribés, 23/25, Neópolis, Natal/RN. Desde 2005.
+- **Delícias do Sertão — Produtos Regionais**. Av. São Miguel dos Caribés, 23, Neópolis, Natal/RN. Desde 2005.
 - Vende produtos do sertão do RN: queijo de coalho, queijo de manteiga, nata, manteiga da terra, carne de sol, carneiro, linguiça, fígado, feijão da terra, bolacha copinha, rapadura, doces e kits de presente.
 - **Queijeira do Neto** é o fornecedor de queijo que mais vende. Também há produtos de Jucurutu (RN).
 - Equipe: o dono e 2 funcionários. PDV: **Gdoor** (sem API; exportar CSV/Excel).
