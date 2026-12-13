@@ -56,7 +56,7 @@ Resumo para continuar o trabalho em outra conversa ou ferramenta. Atualizado em 
 
 - **Stack:** Next.js 16 (App Router, `proxy.ts`), React 19, Tailwind v4, Supabase (Auth + Postgres com RLS) e AI SDK v7 via Vercel AI Gateway (modelo `google/gemini-3.1-flash-lite`, configurável pela variável `AI_MODEL`).
 - **Quatro áreas:** Comercial, Operacional, Financeiro e Estratégico. Cada uma tem um especialista de IA com memória persistente em notas markdown no estilo Obsidian (`[[links]]`, versões e notas fixadas), além de plano de ação e indicadores.
-- **Finanças:** dashboard de entradas e saídas (tabela `lancamentos`, view `lancamentos_mensal`). Tem **dados simulados** de jan/2025 a dez/2026 (`origem = 'simulado'`). Para apagar: `delete from lancamentos where origem='simulado'`.
+- **Finanças:** dashboard de faturamento mensal com vendas e ticket médio (tabela `lancamentos` com coluna `vendas`, view `lancamentos_mensal`). Dados **reais do Gdoor** de 05/02/2025 a 26/10/2026 (`origem = 'importado'`, categoria `Vendas (Gdoor)`, um lançamento por dia), carregados por `supabase/dados_gdoor_2025_2026.sql`. Faturamento bruto = NFC-e (65) + pré-vendas (PV) finalizadas e não canceladas; NF-e 55 "também registrada em NFC-e" fica de fora.
 - **Permissões:**
   - Papéis: admin, gestor e colaborador.
   - Acesso por área: nenhum, leitura ou edição.
@@ -65,7 +65,7 @@ Resumo para continuar o trabalho em outra conversa ou ferramenta. Atualizado em 
 - **Usuários:**
   - pedrohcsouza2005@gmail.com: admin.
   - luis.fellipes@hotmail.com: só leitura de Finanças.
-- **Migrations:** `supabase/migrations/0001` a `0003`. Seed: `supabase/seed.sql` e `supabase/seed_financas_simulado.sql`.
+- **Migrations:** `supabase/migrations/0001` a `0004`. Seed: `supabase/seed.sql` e `supabase/seed_financas_simulado.sql`.
 
 ## Pendências
 
@@ -73,7 +73,7 @@ Resumo para continuar o trabalho em outra conversa ou ferramenta. Atualizado em 
 - [ ] Supabase → Authentication: desligar cadastro público; Site URL `https://gestao.deliciasdosertaorn.com.br`; Redirect URLs com `https://gestao.deliciasdosertaorn.com.br/**`.
 - [ ] Fotos reais para a landing page (produtos da Queijeira do Neto, balcão, fachada).
 - [ ] Confirmar o número da loja (23 ou 25), o horário de funcionamento e as cidades de origem dos produtos.
-- [ ] Exportar vendas e custos do Gdoor para trocar os dados simulados pelos reais.
+- [x] Faturamento e vendas do Gdoor no dashboard (até 26/10/2026). Falta: custos/despesas e atualizar a partir de 27/10.
 
 ## Artefatos no claude.ai (abrem com a mesma conta)
 
